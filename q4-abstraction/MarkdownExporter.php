@@ -8,9 +8,9 @@ class MarkdownExporter extends ReportExporter
         return 'md';
     }
     protected function formatHeader(array $columns): string{
-        $header = '#'. $this->title . PHP_EOL . PHP_EOL;
+        $header = '# '. $this->title . PHP_EOL . PHP_EOL;
         $header .= ' | ' . implode(' | ', $columns) . ' |' . PHP_EOL;
-        $header .= '| ' . implode('| ', array_fill(0, count($columns), '___')) . ' |';
+        $header .= '| ' . implode('| ', array_fill(0, count($columns), '---')) . ' |';
         return $header;
     }
     protected function formatRow(array $row): string{

@@ -4,7 +4,7 @@ declare(strict_types =1);
 require_once __DIR__ . '/Exportable.php';
 function saveReport(Exportable $e, array $rows, string $basename): string
 {
-    $dir = 'output';
+    $dir = __DIR__ . '/output';
     if (!is_dir($dir)){
     mkdir($dir, 0777, true);
     }

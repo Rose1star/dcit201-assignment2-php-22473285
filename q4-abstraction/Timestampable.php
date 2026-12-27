@@ -3,8 +3,8 @@
 declare(strict_types =1);
 trait Timestampable
 {
-    public function stamp(array $date): string
+    public function stamp(string $date): string
     {
-        return "Generated on joined to" . $date;
+        return "Generated on " . $date;
     }
 }
