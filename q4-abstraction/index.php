@@ -30,8 +30,3 @@ $mdPath = saveReport($md, $scores, 'lab_scores');
 echo "Saved: $csvPath\n";
 echo "Saved: $mdPath\n";
 
-try {
-    $abstract = new ReportExporter('Test', $date);
-} catch (Error $e) {
-    echo "Caught expected error: " . $e->getMessage() . "\n";
-}
