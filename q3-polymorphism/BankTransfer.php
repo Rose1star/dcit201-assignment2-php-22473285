@@ -3,8 +3,7 @@
 declare(strict_types=1);
 require_once __DIR__. '/PaymentMethod.php';
 class BankTransfer implements PaymentMethod{
-    readonly
-    public function __construct(string $bankName){
+    public  function __construct(private string $bankName){
         $this->bankName = $bankName;
     }
     public function getName(): string
