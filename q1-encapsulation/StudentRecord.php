@@ -39,7 +39,7 @@ class StudentRecord
         if (!preg_match('/^[A-Z]{4} [0-9]{3}$/', $courseCode)) {
             return false;
         }
-
+            $this->scores[$courseCode] = $score;
       return true;
     }
     public function getScore(string $courseCode): ?float
@@ -54,9 +54,8 @@ class StudentRecord
         if (count($this->scores)===0){
             return  0.0;
         } else {
-            round(array_sum($this->scores) / count ($this->scores),2);
+          return  round(array_sum($this->scores) / count ($this->scores),2);
         }
-    return true;
     }
 public function getGrade(string $courseCode): string{
         $score = $this->getScore($courseCode);
