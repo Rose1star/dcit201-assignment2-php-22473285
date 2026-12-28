@@ -1,5 +1,7 @@
 <?php
-
+//Q4. Adzika Rose Afi
+require_once __DIR__ . '/Timestampable.php';
+require_once __DIR__ . '/saveReport.php';
 require_once 'CsvExporter.php';
 require_once 'MarkdownExporter.php';
 $scores = [
@@ -16,6 +18,9 @@ $md= new MarkdownExporter('LAB SCORES', $date);
 
 echo "MARKDOWN EXPORT \n";
 echo $md->export($scores);
+echo "\n";
+echo "CSV EXPORT \n";
+echo $csv->export($scores);
 echo "\n";
 
 $csvPath = saveReport($csv, $scores, 'lab_scores');
