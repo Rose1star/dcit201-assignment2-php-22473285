@@ -6,7 +6,7 @@ function checkout(PaymentMethod $method, float $amount): string
     $fee  =  $method->getFee($amount);
     $total = $amount + $fee;
 
-    return amount(
+    return sprintf(
         "Method: %s | Amount: GHS %.2f | Fee: GHS %.2f | Total: GHS %.2f",
         $name,
         $amount,
